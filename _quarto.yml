@@ -36,6 +36,7 @@ book:
         - chapters/lec20.qmd
         - chapters/lec21.qmd
         - chapters/lec22.qmd
+        - chapters/lec23.qmd
     - part: "Privacy"
       chapters:
         - chapters/lec24.qmd
